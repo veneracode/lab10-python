@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+tyshchuk/
+.env
+
+postgres_data/
+pgadmin_data/
+
+.idea/
+.vscode/
+.DS_Store
